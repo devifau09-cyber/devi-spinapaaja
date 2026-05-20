@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Spin Wheel Apa Aja disini</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Confetti -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+  <div class="container">
+
+    <h1> SPIN WHEEL</h1>
+
+   <div class="input-area">
+
+  <textarea id="nameInput"
+  placeholder="Masukkan beberapa nama"></textarea>
+
+  <button onclick="addNames()">
+    ➕ Tambahkan Semua
+  </button>
+
+</div>
+
+    <div class="list-container">
+      <h3> Daftar Nama</h3>
+      <ul id="nameList"></ul>
+    </div>
+
+    <div class="wheel-container">
+
+      <div class="arrow"></div>
+
+      <canvas id="wheel" width="500" height="500"></canvas>
+    </div>
+
+    <button id="spinBtn"> SPIN</button>
+
+    <h2 id="winnerText"></h2>
+
+    <div class="history-box">
+      <h3>🏆 Riwayat Pemenang</h3>
+      <button onclick="clearHistory()" class="clear-btn">
+  Hapus Semua Riwayat
+</button>
+      <ul id="historyList"></ul>
+    </div>
+
+  </div>
+
+  <!-- Sound -->
+  <audio id="spinSound" src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_c8c8a73467.mp3?filename=roulette-wheel-6877.mp3"></audio>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
